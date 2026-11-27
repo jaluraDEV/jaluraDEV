@@ -28,7 +28,7 @@ I embrace **AI-assisted & agentic engineering** to the fullest. I view LLMs and 
 ### 🛠️ Featured Work
 
 - 🌟 **[jalura-framework](https://github.com/jaluraDEV/jalura-framework)** — A production-ready 3D adventure & platformer framework for Godot 4. Built for tight, juicy game feel: 15-state player controller, modular world objects, diorama/orbit camera system, and integrated tools.
-- 🏛️ **[haniwa-bridge](https://github.com/jaluraDEV/haniwa-bridge)** — Experimental ACGC x86 decompilation host + 64-bit Godot 4 Forward+ hybrid engine (zero proprietary assets / BYO-ROM).
+- 🏝️ **[SOMMERURLAUB](https://github.com/jaluraDEV/SOMMERURLAUB)** — German fan translation patch for Boku no Natsuyasumi
 
 ---
 
