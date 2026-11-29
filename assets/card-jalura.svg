@@ -27,7 +27,7 @@
       <tspan fill="#565f89">~/projects/</tspan><tspan fill="#c0caf5" font-weight="700">jalura-framework</tspan>
     </text>
     <rect x="320" y="7" width="90" height="20" rx="5" fill="#1d283d" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1" />
-    <text x="365" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#7aa2f7">GODOT 4</text>
+    <text x="365.0" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#7aa2f7">GODOT 4</text>
 
     <!-- Repo Name -->
     <text x="20" y="61" font-size="15.5" font-weight="700" fill="#7dcfff">jalura-framework</text>

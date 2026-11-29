@@ -376,7 +376,7 @@
     <text x="338" y="148" font-size="13" fill="#c0caf5">GDScript · C++ · Python</text>
 
     <text x="250" y="168" font-size="13" fill="#7aa2f7" font-weight="600">focus</text>
-    <text x="338" y="168" font-size="13" fill="#c0caf5">3D platformer physics · tooling · reverse engineering</text>
+    <text x="338" y="168" font-size="13" fill="#c0caf5">3D physics · agent tooling · reverse engineering</text>
 
     <text x="250" y="188" font-size="13" fill="#7aa2f7" font-weight="600">workflow</text>
     <text x="338" y="188" font-size="13" fill="#9ece6a">human-steered · agent-heavy</text>
