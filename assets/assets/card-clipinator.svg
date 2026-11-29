@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 154" width="860" height="154" role="img" aria-label="Clip-I-Nator">
+  <defs>
+    <linearGradient id="clipinator-acc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#73daca" />
+      <stop offset="100%" stop-color="#9ece6a" />
+    </linearGradient>
+    <clipPath id="clipinator-acc-clip">
+      <rect x="1" y="1" width="858" height="152" rx="10" />
+    </clipPath>
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipinator-acc-clip)">
+    <rect x="1" y="1" width="858" height="152" rx="10" fill="#1a1b26" />
+    <rect x="1" y="1" width="858" height="32" fill="#16161e" />
+    <line x1="1" y1="33" x2="859" y2="33" stroke="#292e42" stroke-width="1" />
+
+    <!-- Left Accent Strip -->
+    <rect x="1" y="33" width="3.5" height="120" fill="url(#clipinator-acc)" />
+
+    <!-- Header Path & Badge -->
+    <text x="18" y="21" font-size="11.5">
+      <tspan fill="#565f89">~/projects/</tspan><tspan fill="#c0caf5" font-weight="700">Clip-I-Nator</tspan>
+    </text>
+    <rect x="750" y="7" width="96" height="20" rx="5" fill="#1a2c26" stroke="#9ece6a" stroke-opacity="0.35" stroke-width="1" />
+    <text x="798.0" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#9ece6a">PYTHON CLI</text>
+
+    <!-- Repo Name -->
+    <text x="20" y="61" font-size="15.5" font-weight="700" fill="#73daca">Clip-I-Nator</text>
+
+    <!-- Description -->
+    <text x="20" y="86" font-size="12" fill="#a9b1d6">Deterministic local video editing CLI (faster-whisper + FFmpeg + kinetic subtitles).</text>
+    <text x="20" y="105" font-size="12" fill="#a9b1d6">Built to be operated by quota-based AI coding agents with zero external LLM APIs.</text>
+
+    <!-- Bottom Metadata -->
+    <line x1="20" y1="120" x2="842" y2="120" stroke="#24283b" stroke-width="1" />
+    <text x="20" y="138" font-size="11"><tspan fill="#9ece6a">● </tspan><tspan fill="#a9b1d6">Python</tspan><tspan fill="#3b4261">  ·  </tspan><tspan fill="#787c99">faster-whisper</tspan><tspan fill="#3b4261">  ·  </tspan><tspan fill="#787c99">FFmpeg</tspan><tspan fill="#3b4261">  ·  </tspan><tspan fill="#787c99">Zero API</tspan></text>
+    <text x="842" y="138" text-anchor="end" font-size="11" fill="#73daca">open ↗</text>
+  </g>
+
+  <rect x="1" y="1" width="858" height="152" rx="10" fill="none" stroke="#292e42" stroke-width="1.5" />
+</svg>

@@ -7,3 +7,7 @@
   -->&nbsp;<!--
   --><a href="https://github.com/jaluraDEV/SOMMERURLAUB"><img src="./assets/card-sommerurlaub.svg" width="49.3%" alt="SOMMERURLAUB" /></a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/jaluraDEV/Clip-I-Nator"><img src="./assets/card-clipinator.svg" width="100%" alt="Clip-I-Nator" /></a>
+</p>

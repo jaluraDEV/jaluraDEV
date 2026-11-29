@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 156" width="424" height="156" role="img" aria-label="jalura-framework">
+  <defs>
+    <linearGradient id="jalura-acc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7dcfff" />
+      <stop offset="100%" stop-color="#478cbf" />
+    </linearGradient>
+    <clipPath id="jalura-acc-clip">
+      <rect x="1" y="1" width="422" height="154" rx="10" />
+    </clipPath>
+    <style>
+      text {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#jalura-acc-clip)">
+    <rect x="1" y="1" width="422" height="154" rx="10" fill="#1a1b26" />
+    <rect x="1" y="1" width="422" height="32" fill="#16161e" />
+    <line x1="1" y1="33" x2="423" y2="33" stroke="#292e42" stroke-width="1" />
+
+    <!-- Left Accent Strip -->
+    <rect x="1" y="33" width="3.5" height="122" fill="url(#jalura-acc)" />
+
+    <!-- Header Path & Badge -->
+    <text x="18" y="21" font-size="11.5">
+      <tspan fill="#565f89">~/projects/</tspan><tspan fill="#c0caf5" font-weight="700">jalura-framework</tspan>
+    </text>
+    <rect x="320" y="7" width="90" height="20" rx="5" fill="#1d283d" stroke="#7aa2f7" stroke-opacity="0.35" stroke-width="1" />
+    <text x="365.0" y="21" text-anchor="middle" font-size="10" font-weight="700" fill="#7aa2f7">GODOT 4</text>
+
+    <!-- Repo Name -->
+    <text x="20" y="61" font-size="15.5" font-weight="700" fill="#7dcfff">jalura-framework</text>
+
+    <!-- Description -->
+    <text x="20" y="86" font-size="12" fill="#a9b1d6">3D adventure &amp; platformer framework.</text>
+    <text x="20" y="105" font-size="12" fill="#a9b1d6">15-state controller, modular objects, orbit cam.</text>
+
+    <!-- Bottom Metadata -->
+    <line x1="20" y1="122" x2="406" y2="122" stroke="#24283b" stroke-width="1" />
+    <text x="20" y="140" font-size="11"><tspan fill="#7aa2f7">● </tspan><tspan fill="#a9b1d6">GDScript</tspan><tspan fill="#3b4261">  ·  </tspan><tspan fill="#787c99">3D Physics</tspan><tspan fill="#3b4261">  ·  </tspan><tspan fill="#787c99">Tools</tspan></text>
+    <text x="406" y="140" text-anchor="end" font-size="11" fill="#7dcfff">open ↗</text>
+  </g>
+
+  <rect x="1" y="1" width="422" height="154" rx="10" fill="none" stroke="#292e42" stroke-width="1.5" />
+</svg>
